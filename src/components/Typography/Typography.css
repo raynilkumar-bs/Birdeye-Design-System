@@ -1,0 +1,26 @@
+/* Typography component — Layer 3: resets only, uses tokenized utility classes */
+
+.aero-display-regular,
+.aero-display-medium,
+.aero-display-bold,
+.aero-h1-regular,
+.aero-h1-medium,
+.aero-h1-bold,
+.aero-h2-regular,
+.aero-h2-medium,
+.aero-h2-bold,
+.aero-h3-regular,
+.aero-h3-medium,
+.aero-h3-bold,
+.aero-body1-regular,
+.aero-body1-medium,
+.aero-body1-bold,
+.aero-body2-light,
+.aero-body2-regular,
+.aero-body2-medium,
+.aero-body2-bold,
+.aero-small-regular,
+.aero-small-medium,
+.aero-small-bold {
+  margin: 0;
+}

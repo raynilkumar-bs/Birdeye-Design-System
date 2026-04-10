@@ -1,0 +1,144 @@
+/* ==========================================================================
+   Aero Design System — Typography Tokens
+   Extracted from Figma: "Aero Design System"
+
+   Platform: Web & Mobile Android → Roboto
+   Platform: Mobile iOS only     → SF Pro
+
+   All letter-spacing values are -2% unless noted.
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+:root {
+  /* -----------------------------------------------------------------------
+     Font Families
+     ----------------------------------------------------------------------- */
+  --font-family-web: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-family-ios: 'SF Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* -----------------------------------------------------------------------
+     Font Weights
+     ----------------------------------------------------------------------- */
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+
+  /* -----------------------------------------------------------------------
+     Letter Spacing
+     ----------------------------------------------------------------------- */
+  --letter-spacing-tight: -0.02em; /* -2% used across all web styles */
+  --letter-spacing-normal: 0;      /* iOS styles */
+
+  /* -----------------------------------------------------------------------
+     Type Scale — Web & Mobile Android  (Roboto)
+     Each level defines: font-size / line-height
+     ----------------------------------------------------------------------- */
+
+  /* Display — 32px */
+  --font-size-display: 32px;
+  --line-height-display: 48px;      /* 1.5× */
+
+  /* Heading 1 — 24px */
+  --font-size-h1: 24px;
+  --line-height-h1: 36px;           /* 1.5× */
+
+  /* Heading 2 — 20px */
+  --font-size-h2: 20px;
+  --line-height-h2: 30px;           /* 1.5× */
+
+  /* Heading 3 — 18px */
+  --font-size-h3: 18px;
+  --line-height-h3: 26px;           /* ≈1.44× */
+
+  /* Body 1 — 16px */
+  --font-size-body1: 16px;
+  --line-height-body1: 24px;        /* 1.5× */
+
+  /* Body 2 — 14px */
+  --font-size-body2: 14px;
+  --line-height-body2: 20px;        /* ≈1.43× */
+
+  /* Small Body — 12px */
+  --font-size-small: 12px;
+  --line-height-small: 18px;        /* 1.5× */
+
+  /* -----------------------------------------------------------------------
+     Type Scale — Mobile iOS  (SF Pro)
+     iOS uses 150% line-height and 0 letter-spacing throughout.
+     ----------------------------------------------------------------------- */
+
+  /* Display — 28px */
+  --font-size-ios-display: 28px;
+  --line-height-ios-display: 42px;  /* 150% */
+
+  /* Heading 1 — 24px */
+  --font-size-ios-h1: 24px;
+  --line-height-ios-h1: 36px;
+
+  /* Heading 2 — 20px */
+  --font-size-ios-h2: 20px;
+  --line-height-ios-h2: 30px;
+
+  /* Heading 3 — 18px */
+  --font-size-ios-h3: 18px;
+  --line-height-ios-h3: 27px;
+
+  /* Body 1 — 16px */
+  --font-size-ios-body1: 16px;
+  --line-height-ios-body1: 24px;
+
+  /* Body 2 — 14px */
+  --font-size-ios-body2: 14px;
+  --line-height-ios-body2: 21px;
+
+  /* Small Body — 12px */
+  --font-size-ios-small: 12px;
+  --line-height-ios-small: 18px;
+
+  /* Tiny — 10px */
+  --font-size-ios-tiny: 10px;
+  --line-height-ios-tiny: 15px;
+}
+
+/* =========================================================================
+   Utility Classes — Web & Android (Roboto)
+   Usage: <p class="aero-body1-medium">Some text</p>
+   ========================================================================= */
+
+/* Display */
+.aero-display-regular  { font-family: var(--font-family-web); font-size: var(--font-size-display); line-height: var(--line-height-display); font-weight: var(--font-weight-regular); letter-spacing: var(--letter-spacing-tight); }
+.aero-display-medium   { font-family: var(--font-family-web); font-size: var(--font-size-display); line-height: var(--line-height-display); font-weight: var(--font-weight-medium);  letter-spacing: var(--letter-spacing-tight); }
+.aero-display-bold     { font-family: var(--font-family-web); font-size: var(--font-size-display); line-height: var(--line-height-display); font-weight: var(--font-weight-bold);    letter-spacing: var(--letter-spacing-tight); }
+
+/* Heading 1 */
+.aero-h1-regular       { font-family: var(--font-family-web); font-size: var(--font-size-h1); line-height: var(--line-height-h1); font-weight: var(--font-weight-regular); letter-spacing: var(--letter-spacing-tight); }
+.aero-h1-medium        { font-family: var(--font-family-web); font-size: var(--font-size-h1); line-height: var(--line-height-h1); font-weight: var(--font-weight-medium);  letter-spacing: var(--letter-spacing-tight); }
+.aero-h1-bold          { font-family: var(--font-family-web); font-size: var(--font-size-h1); line-height: var(--line-height-h1); font-weight: var(--font-weight-bold);    letter-spacing: var(--letter-spacing-tight); }
+
+/* Heading 2 */
+.aero-h2-regular       { font-family: var(--font-family-web); font-size: var(--font-size-h2); line-height: var(--line-height-h2); font-weight: var(--font-weight-regular); letter-spacing: var(--letter-spacing-tight); }
+.aero-h2-medium        { font-family: var(--font-family-web); font-size: var(--font-size-h2); line-height: var(--line-height-h2); font-weight: var(--font-weight-medium);  letter-spacing: var(--letter-spacing-tight); }
+.aero-h2-bold          { font-family: var(--font-family-web); font-size: var(--font-size-h2); line-height: var(--line-height-h2); font-weight: var(--font-weight-bold);    letter-spacing: var(--letter-spacing-tight); }
+
+/* Heading 3 */
+.aero-h3-regular       { font-family: var(--font-family-web); font-size: var(--font-size-h3); line-height: var(--line-height-h3); font-weight: var(--font-weight-regular); letter-spacing: var(--letter-spacing-tight); }
+.aero-h3-medium        { font-family: var(--font-family-web); font-size: var(--font-size-h3); line-height: var(--line-height-h3); font-weight: var(--font-weight-medium);  letter-spacing: var(--letter-spacing-tight); }
+.aero-h3-bold          { font-family: var(--font-family-web); font-size: var(--font-size-h3); line-height: var(--line-height-h3); font-weight: var(--font-weight-bold);    letter-spacing: var(--letter-spacing-tight); }
+
+/* Body 1 */
+.aero-body1-regular    { font-family: var(--font-family-web); font-size: var(--font-size-body1); line-height: var(--line-height-body1); font-weight: var(--font-weight-regular); letter-spacing: var(--letter-spacing-tight); }
+.aero-body1-medium     { font-family: var(--font-family-web); font-size: var(--font-size-body1); line-height: var(--line-height-body1); font-weight: var(--font-weight-medium);  letter-spacing: var(--letter-spacing-tight); }
+.aero-body1-bold       { font-family: var(--font-family-web); font-size: var(--font-size-body1); line-height: var(--line-height-body1); font-weight: var(--font-weight-bold);    letter-spacing: var(--letter-spacing-tight); }
+
+/* Body 2 */
+.aero-body2-light      { font-family: var(--font-family-web); font-size: var(--font-size-body2); line-height: var(--line-height-body2); font-weight: var(--font-weight-light);   letter-spacing: var(--letter-spacing-tight); }
+.aero-body2-regular    { font-family: var(--font-family-web); font-size: var(--font-size-body2); line-height: var(--line-height-body2); font-weight: var(--font-weight-regular); letter-spacing: var(--letter-spacing-tight); }
+.aero-body2-medium     { font-family: var(--font-family-web); font-size: var(--font-size-body2); line-height: var(--line-height-body2); font-weight: var(--font-weight-medium);  letter-spacing: var(--letter-spacing-tight); }
+.aero-body2-bold       { font-family: var(--font-family-web); font-size: var(--font-size-body2); line-height: var(--line-height-body2); font-weight: var(--font-weight-bold);    letter-spacing: var(--letter-spacing-tight); }
+
+/* Small Body */
+.aero-small-regular    { font-family: var(--font-family-web); font-size: var(--font-size-small); line-height: var(--line-height-small); font-weight: var(--font-weight-regular); letter-spacing: var(--letter-spacing-tight); }
+.aero-small-medium     { font-family: var(--font-family-web); font-size: var(--font-size-small); line-height: var(--line-height-small); font-weight: var(--font-weight-medium);  letter-spacing: var(--letter-spacing-tight); }
+.aero-small-bold       { font-family: var(--font-family-web); font-size: var(--font-size-small); line-height: var(--line-height-small); font-weight: var(--font-weight-bold);    letter-spacing: var(--letter-spacing-tight); }

@@ -1,0 +1,46 @@
+/* ==========================================================================
+   Aero Design System — Elevation / Shadow Tokens
+   Extracted from Figma: "Aero Design System"
+
+   Base color: #212121 (Gray 900) at varying opacities.
+   Same for web and mobile.
+   ========================================================================== */
+
+:root {
+  /* -----------------------------------------------------------------------
+     Core Elevation Scale
+     ----------------------------------------------------------------------- */
+
+  /* xs — Very subtle; used for cards at rest, subtle depth cues */
+  --shadow-xs: 0px 2px 12px 1px rgba(33, 33, 33, 0.06);
+
+  /* sm — Subtle; used for interactive elements on hover, small cards */
+  --shadow-sm: 0px 4px 8px 0px rgba(33, 33, 33, 0.18);
+
+  /* md — Elevated; used for dropdowns, popovers, floating elements */
+  --shadow-md: 0px 10px 24px 0px rgba(33, 33, 33, 0.20);
+
+  /* lg — Most elevated; used for modals, dialogs, overlays */
+  --shadow-lg: 0px 20px 34px 0px rgba(33, 33, 33, 0.16);
+
+  /* -----------------------------------------------------------------------
+     Special-purpose Shadows
+     ----------------------------------------------------------------------- */
+
+  /* Map marker — tight, strong shadow for map pins */
+  --shadow-map-marker: 0px 2px 2px 0px rgba(33, 33, 33, 0.35);
+
+  /* Gradient shadow — decorative, offset shadow with spread */
+  --shadow-gradient: 4px 4px 40px 10px rgba(33, 33, 33, 0.20);
+}
+
+/* =========================================================================
+   Utility Classes
+   Usage: <div class="aero-shadow-md">…</div>
+   ========================================================================= */
+
+.aero-shadow-xs  { box-shadow: var(--shadow-xs); }
+.aero-shadow-sm  { box-shadow: var(--shadow-sm); }
+.aero-shadow-md  { box-shadow: var(--shadow-md); }
+.aero-shadow-lg  { box-shadow: var(--shadow-lg); }
+.aero-shadow-none { box-shadow: none; }

@@ -1,0 +1,101 @@
+/* Elevation showcase — Layer 3: references only Layer 2 alias tokens */
+
+.elevation-showcase__section {
+  margin-bottom: var(--space-13);
+}
+
+.elevation-showcase__heading {
+  font-family: var(--font-family);
+  font-size: var(--text-heading-sm);
+  line-height: var(--leading-normal);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--tracking-tight);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-4) 0;
+}
+
+.elevation-showcase__note {
+  font-family: var(--font-family);
+  font-size: var(--text-body);
+  line-height: var(--leading-normal);
+  color: var(--color-text-secondary);
+  margin: 0 0 var(--space-9) 0;
+}
+
+.elevation-showcase__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--size-grid-min-md), 1fr));
+  gap: var(--space-10);
+}
+
+/* Individual card */
+.elevation-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-9);
+  background: var(--color-bg-primary);
+  border-radius: var(--radius-xl);
+  min-height: var(--size-elevation-card-min-h);
+  transition:
+    transform var(--duration-slow) var(--easing-default),
+    box-shadow var(--duration-slow) var(--easing-default);
+}
+
+.elevation-card:hover {
+  transform: var(--transform-lift);
+}
+
+.elevation-card__level {
+  font-family: var(--font-family);
+  font-size: var(--text-body);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+}
+
+.elevation-card__desc {
+  font-family: var(--font-family);
+  font-size: var(--text-body);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text-secondary);
+  letter-spacing: var(--tracking-tight);
+}
+
+.elevation-card__value {
+  font-family: var(--font-family-mono);
+  font-size: var(--text-sm);
+  color: var(--color-text-tertiary);
+  background: var(--color-bg-code);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  word-break: break-all;
+  margin-top: auto;
+}
+
+/* Hierarchy stacking demo */
+.elevation-showcase__hierarchy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-8);
+  padding: var(--space-13) var(--space-9);
+  background: var(--color-bg-secondary);
+  border-radius: var(--radius-xl);
+}
+
+.elevation-showcase__layer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--size-elevation-layer-w);
+  height: var(--size-elevation-layer-h);
+  background: var(--color-bg-primary);
+  border-radius: var(--radius-lg);
+  position: relative;
+}
+
+.elevation-showcase__layer .elevation-card__level {
+  font-size: var(--text-body-sm);
+}
